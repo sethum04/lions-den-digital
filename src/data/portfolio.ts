@@ -9,7 +9,7 @@ export const profile = {
   phone: "072 678 7192",
   phoneLink: "tel:+27726787192",
   github: "https://github.com/sethum04",
-  linkedin: "https://www.linkedin.com/in/sesethumatyolo-19820a453",
+  linkedin: "https://www.linkedin.com/in/sesethu-matyolo-19820a453",
   cv: "/Sesethu-Matyolo-CV.pdf",
   repository: "https://github.com/sethum04/NathiSiConnected",
 };
